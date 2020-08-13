@@ -21,7 +21,7 @@ Renaming files by their Date Taken is common in modern digital cameras which all
 ## Examples
 Here is an example of the case where the date and were not setup correctly in an older digital camera:
 
-![Date not set in camera](http://www.wtblock.org/images/save/RenameByDateExample1.jpg)
+![Date not set in camera](http://www.wtblock.org/images/save/RenameByDateExample1a.jpg)
 
 Running the command line with a wild card only affects one of the files:
 
@@ -29,5 +29,14 @@ Running the command line with a wild card only affects one of the files:
 
 This is what the folder looks like now:
 
-![Folder results](http://www.wtblock.org/images/save/RenameByDateResult1.jpg)
+![Folder results](http://www.wtblock.org/images/save/RenameByDateResult1a.jpg)
 
+* One of the files was renamed as expected, but its Date Taken has not changed.
+* There is a new folder called "Corrected"
+
+The "Corrected" folder has a copy of the renamed file that does have the Date Taken updated:
+
+![The corrected folder](http://www.wtblock.org/images/save/RenameByDateCorrected.jpg)
+
+
+***
