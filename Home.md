@@ -15,7 +15,7 @@ Executing the program with no parameters will display usage information:
 ## Scenarios
 Renaming files by their Date Taken is common in modern digital cameras which allows the image files to be sorted correctly by Date Taken. Their are however scenarios where this is not done that require RenameByDate:
 
-* Older photographs taken by earlier camera models tended to use a prefix followed by number was incremented for each photograph.
+* Older photographs taken by earlier camera models tended to use a prefix followed by number which was incremented for each photograph.
 * Taking photographs with a modern camera of a photo album (the date taken will not be the same as the event).
 * For whatever reason, I several sets of professional photographs that do not have any date taken metadata.
 * The digital camera did not have the correct date and time set when the photograph was taken.
