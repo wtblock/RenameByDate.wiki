@@ -1,7 +1,9 @@
 # Welcome to the RenameByDate wiki!
 A Windows command line program to rename file(s) using the given date or by the Date Taken metadata. 
 
-If date information is provided, the time portion comes from the Date Taken if available, otherwise the modification time is used. Also a "Corrected" folder will be created with the same filenames, but these files will have their Date Taken metadata set to match the renamed file. 
+If date information is provided, the time portion comes from the Date Taken if available, otherwise the modification time is used. Also a "Corrected" folder will be created with the same filenames, but these files will have their Date Taken metadata set to match the renamed file.
+
+> **NOTE:** it should be noted the renaming does take place in the original folder because renaming the files is the intent and if the Date Taken is wrong, the process would have to be run again anyway after correcting the Date Taken.
 
 If no date information is supplied, the date and time come from the Date Taken and will error out if no Date Taken is available. The file format is: "YYYY_MM_DD_HH_MM_SS" to create files that will sort correctly by the date taken.
 
@@ -13,11 +15,11 @@ Executing the program with no parameters will display usage information:
 
 ***
 ## Scenarios
-Renaming files by their Date Taken is common in modern digital cameras which allows the image files to be sorted correctly by Date Taken. Their are however scenarios where this is not done that require RenameByDate:
+Renaming files by their Date Taken is common in modern digital cameras which allows the image files to be sorted correctly by Date Taken. There are however scenarios where this is not done that requires RenameByDate:
 
 * Older photographs taken by earlier camera models tended to use a prefix followed by number which was incremented for each photograph.
 * Taking photographs with a modern camera of a photo album (the date taken will not be the same as the event).
-* For whatever reason, I several sets of professional photographs that do not have any date taken metadata.
+* For whatever reason, I have several sets of professional photographs that do not have any date taken metadata.
 * The digital camera did not have the correct date and time set when the photograph was taken.
 
 ***
