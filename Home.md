@@ -97,7 +97,9 @@ Since both files have the same "Date Taken", the second file has "_02" added to 
 
 ***
 ## Conclusion
-While curating my family photographs, which as I mentioned above includes more than 30,000 photographs, the FindMissingDateTaken program was able to search them all in 23 seconds and generate a text file containing a list of images that needed to be mitigated. There are several similar utility application on my GitHub site that can assist in your own mitigation projects:
+While curating my family photographs, which as I mentioned above includes more than 30,000 photographs, I was able to locate numerous duplications. In the old days, automatic uploads from camera phones to the cloud would automatically reduce the image's resolution. After I stopped using a phone, I uploaded its images directly to the cloud at full resolution. Renaming the files consistently between the camera roll and the previously uploaded files made it easy to identify these overlaps because the files were named by date and my files are organized by date. When I went to put the newly uploaded files into their proper place by date, I was able to replace the low resolution versions with the newly uploaded high resolution versions.
+
+Mitigating "Date Taken" issues can be assisted by these other programs on my GitHub site:
 
 * [DeltaDateTaken](https://github.com/wtblock/DeltaDateTaken)...finds the difference in hours between two image's "Date Taken" metadata.
 * [OffsetHours](https://github.com/wtblock/OffsetHours)...will use the value found above to correct the "Date Taken" of image files.
