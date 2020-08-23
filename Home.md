@@ -96,3 +96,12 @@ Here is the what the folder looks like:
 Since both files have the same Date Taken, the second file has "_02" added to the name to keep the filenames unique.
 
 ***
+## Conclusion
+While curating my family photographs, which as I mentioned above includes more than 30,000 photographs, the FindMissingDateTaken program was able to search them all in 23 seconds and generate a text file containing a list of images that needed to be mitigated. There are several similar utility application on my GitHub site that can assist in your own mitigation projects:
+
+* [DeltaDateTaken](https://github.com/wtblock/DeltaDateTaken)...finds the difference in hours between two image's "Date Taken" metadata.
+* [OffsetHours](https://github.com/wtblock/OffsetHours)...will use the value found above to correct the "Date Taken" of image files.
+* [ReadDateTaken](https://github.com/wtblock/ReadDateTaken)...will set the "Date Taken" by reading encoded date and time from the image filename.
+* [FindMissingDateTaken](https://github.com/wtblock/FindMissingDateTaken)...will search given directory tree for images with missing "Date Taken" metadata.
+
+***
