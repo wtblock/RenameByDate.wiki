@@ -3,7 +3,7 @@ A Windows command line program to rename file(s) using the given date or by the 
 
 If date information is provided, the time portion comes from the Date Taken if available, otherwise the modification time is used. Also a "Corrected" folder will be created with the same filenames, but these files will have their Date Taken metadata set to match the renamed file.
 
-> **NOTE:** it should be noted the renaming does take place in the original folder because renaming the files is the intent and if the Date Taken is wrong, the process would have to be run again anyway after correcting the Date Taken.
+> **NOTE:** it should be noted the renaming does take place in the original folder to allow the contents of the "Corrected" folder to be copied back over the originals. Another special case is when no date parameters are supplied, in which case no "Corrected" folder is created, the original files are simply renamed by the Date Taken if available and nothing changes if Date Taken is not available. Since the original file's Date Taken is not modified, a mistake in renaming can easily be corrected by running the program again with no date parameters on the affected folders.
 
 If no date information is supplied, the date and time come from the Date Taken and will error out if no Date Taken is available. The file format is: "YYYY_MM_DD_HH_MM_SS" to create files that will sort correctly by the date taken.
 
@@ -47,8 +47,9 @@ The "Corrected" folder has a copy of the renamed file that does have the Date Ta
 
 ![The corrected folder](http://www.wtblock.org/images/save/RenameByDateCorrected.jpg)
 
-> **NOTE:** Since running the program without wild cards will recursively modify sub-directories, changing metadata is not committed to the original filename. In my case, I have about 30,000 files in my family album and making a simple mistake in folder name could be a disaster. That actually happened to me, but I closed the command prompt quickly enough to avoid a major setback. In this example, since the Date Taken was changed to expected value, I will move it to the original folder.
-**ALSO:** it should be noted that the renaming does take place in the original folder because renaming the files is the intent and if the Date Taken is wrong, the process would have to be run again anyway after correcting the Date Taken.
+> **NOTE:** Since running the program without wild cards will recursively modify sub-directories, changing metadata is not committed to the original filename. In my case, I have about 30,000 files in my family album and making a simple mistake in folder name could be a disaster by changing the Date Taken in an entire tree of photographs. That actually happened to me, but I closed the command prompt quickly enough to avoid a major setback. In this example, since the Date Taken was changed to expected value, I will move it to the original folder.
+
+> **ALSO:** it should be noted the renaming does take place in the original folder to allow the contents of the "Corrected" folder to be copied back over the originals. Another special case is when no date parameters are supplied, in which case no "Corrected" folder is created, the original files are simply renamed by the Date Taken if available and nothing changes if Date Taken is not available. Since the original file's Date Taken is not modified, a mistake in renaming can easily be corrected by running the program again with no date parameters on the affected folders.
 
 ***
 ### Missing Date Taken
@@ -82,7 +83,7 @@ In the above command line a specific filename was given instead of a wild card, 
 
 ![The two images are now time and date aligned](http://www.wtblock.org/images/save/RenameByDateResult2a.jpg)
 
-The Date Taken value are now identical between the two files.
+The Date Taken values are now identical between the two files.
 
 If we rerun the RenameByDate program without any date parameter, both files will be correctly renamed to match the Date Taken:
 
